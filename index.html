@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Friendly, dependable managed IT support, cybersecurity and Microsoft 365 help for small businesses.">
+  <meta name="theme-color" content="#0b2342">
+  <title>Your IT Team | IT support from people who know your business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+/* YOUR IT TEAM — visual system
+   Brand: #558BC3 blue / #CA2128 red / deep navy
+   Sections and components are intentionally modular for Figma recreation. */
+:root{--blue:#558bc3;--blue-dark:#286da9;--red:#ca2128;--navy:#0b2342;--ink:#132b49;--muted:#61738a;--pale:#f2f7fc;--line:#dce7f1;--white:#fff;--radius:22px;--shadow:0 18px 55px rgba(17,52,88,.10);--font:'DM Sans',sans-serif;--display:'Manrope',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;background:#fff}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin-inline:auto}.skip-link{position:absolute;left:-999px;top:10px;background:#fff;padding:10px;z-index:100}.skip-link:focus{left:10px}.site-header{height:82px;position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(220,231,241,.8)}.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{display:inline-flex;align-items:center;gap:11px;font:800 21px var(--display);letter-spacing:-.8px;color:var(--navy);white-space:nowrap}.brand-mark{width:30px;height:30px;position:relative;display:inline-block}.brand-mark:before,.brand-mark:after{content:"";position:absolute;width:19px;height:19px;border:5px solid var(--blue);border-radius:50%;transform:rotate(-35deg);top:4px;left:0}.brand-mark:after{border-color:var(--red);left:10px;top:7px;border-left-color:transparent}.brand-mark i,.brand-mark b{display:none}.primary-nav{display:flex;align-items:center;gap:29px;font-size:13px;font-weight:700}.primary-nav>a:not(.button){transition:color .2s}.primary-nav>a:not(.button):hover,.footer-links a:hover{color:var(--blue)}.language-switch{border:0;background:transparent;color:var(--ink);font:700 13px var(--font);cursor:pointer}.language-switch span{color:var(--blue)}.button{min-height:49px;display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:0 22px;border-radius:999px;font-size:13px;font-weight:700;transition:transform .2s,box-shadow .2s,background .2s}.button:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(28,93,153,.2)}.button-primary{color:#fff;background:var(--blue-dark);box-shadow:0 8px 20px rgba(40,109,169,.15)}.button-outline{border:1px solid var(--blue);color:var(--navy);background:rgba(255,255,255,.7)}.button-light{background:#fff;color:var(--navy)}.nav-cta{min-height:43px;padding-inline:19px}.menu-toggle{display:none}
+.hero{min-height:610px;position:relative;display:flex;align-items:center;overflow:hidden;background:#eaf3fb}.hero-photo{position:absolute;inset:0 0 0 34%;background:url("assets/hero-team.jpg") center 42%/cover no-repeat}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#f0f7fd 0%,rgba(240,247,253,.98) 28%,rgba(240,247,253,.82) 43%,rgba(240,247,253,.08) 67%,rgba(6,29,57,.08) 100%)}.hero-content{position:relative;z-index:2;padding-block:82px 105px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue-dark);font-size:10px;font-weight:800;letter-spacing:1.55px;text-transform:uppercase}.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 0 5px rgba(202,33,40,.1)}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:var(--display);letter-spacing:-1.2px}h1{max-width:620px;margin:20px 0 20px;font-size:clamp(44px,5.1vw,68px);line-height:1.06;font-weight:800;color:var(--navy)}h1 em,h2 em{font-style:normal;color:var(--red)}.hero-content>p{max-width:490px;margin-bottom:27px;color:#425b75;font-size:17px;line-height:1.65}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{display:flex;align-items:center;gap:9px;margin-top:27px;color:#536981;font-size:12px;font-weight:600}.note-check{width:19px;height:19px;border-radius:50%;display:grid;place-items:center;background:#dcecf8;color:#1d70b2;font-size:12px}.hero-floating-card{position:absolute;z-index:3;right:max(4vw,calc((100vw - 1160px)/2));bottom:43px;display:flex;align-items:center;gap:12px;padding:14px 19px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.8);border-radius:15px;box-shadow:var(--shadow)}.floating-icon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#e8f2fb;color:var(--blue-dark);font-size:21px}.hero-floating-card strong,.hero-floating-card small,.visual-caption strong,.visual-caption small{display:block}.hero-floating-card strong{font-size:12px}.hero-floating-card small{font-size:10px;color:var(--muted)}
+.trust-strip{background:#f6f9fc;border-block:1px solid #e6edf4}.trust-grid{min-height:86px;display:grid;grid-template-columns:repeat(4,1fr);align-items:center}.trust-grid>div{display:flex;justify-content:center;align-items:center;gap:12px;color:#38516b;font-size:12px;font-weight:700}.trust-grid>div+div{border-left:1px solid #d8e3ee}.trust-icon{font-size:22px;color:var(--blue-dark)}
+.section{padding:108px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:39px}.section-heading h2,.process-heading h2{margin:10px 0 0;font-size:clamp(32px,4vw,45px);line-height:1.15;color:var(--navy)}.section-heading>p{max-width:385px;margin:0 0 5px;color:var(--muted);font-size:14px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.service-card{overflow:hidden;border:1px solid var(--line);border-radius:19px;background:#fff;box-shadow:0 8px 30px rgba(17,52,88,.045);transition:transform .25s,box-shadow .25s}.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.service-image{height:185px;position:relative;overflow:hidden;background:#e9f2fa}.service-image img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.service-card:hover .service-image img{transform:scale(1.05)}.service-number{position:absolute;top:14px;right:15px;padding:5px 9px;border-radius:30px;background:rgba(255,255,255,.88);font-size:10px;font-weight:800;color:var(--blue-dark)}.service-copy{position:relative;padding:24px 24px 27px}.service-icon{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#eaf3fb;color:var(--blue-dark);font-size:21px;margin-bottom:16px}.service-copy h3{font-size:19px;letter-spacing:-.5px;margin-bottom:9px}.service-copy p{min-height:48px;margin-bottom:17px;color:var(--muted);font-size:13px;line-height:1.6}.text-link{display:inline-flex;align-items:center;gap:9px;color:var(--blue-dark);font-size:12px;font-weight:800}.text-link span{transition:transform .2s}.text-link:hover span{transform:translateX(4px)}
+.industry-section{display:grid;grid-template-columns:1fr 1fr;min-height:400px;background:#edf4fa}.industry-image{min-height:400px;overflow:hidden}.industry-image img{width:100%;height:100%;object-fit:cover}.industry-content{position:relative;align-self:center;max-width:620px;padding:65px clamp(38px,7vw,115px) 65px 75px}.industry-content h2{font-size:clamp(31px,3.5vw,43px);line-height:1.15;margin:14px 0 17px;color:var(--navy)}.industry-content p{max-width:440px;color:var(--muted);font-size:14px;margin-bottom:23px}.industry-accent{position:absolute;left:0;top:50%;width:4px;height:130px;transform:translateY(-50%);background:var(--red);border-radius:4px}
+.pricing-section{padding-block:105px;background:linear-gradient(180deg,#fff 0%,#f8fbfe 100%)}.pricing-layout{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:70px}.pricing-copy h2{max-width:470px;margin:13px 0 17px;font-size:clamp(35px,4vw,49px);line-height:1.1;color:var(--navy)}.pricing-copy>p{max-width:450px;color:var(--muted);font-size:14px;margin-bottom:25px}.pricing-points{display:flex;gap:22px;flex-wrap:wrap;margin-top:23px;color:#526b83;font-size:11px;font-weight:700}.pricing-points span: first-letter{color:var(--blue)}.pricing-visual{height:330px;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:30px;background:radial-gradient(ellipse at 60% 55%,#dcecf9 0%,#eef5fb 48%,#f7fafc 76%)}.pricing-visual:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:linear-gradient(135deg,#4d91cc,#0d3f72);right:8%;top:10%;opacity:.95}.pricing-visual:after{content:"";position:absolute;width:160px;height:220px;background:var(--red);clip-path:polygon(45% 0,100% 0,55% 100%,0 100%);right:2%;top:0;opacity:.95}.pricing-visual>img{position:relative;z-index:2;width:78%;height:76%;object-fit:cover;border-radius:16px;box-shadow:0 25px 55px rgba(8,36,68,.25);transform:rotate(-4deg)}.visual-orbit{position:absolute;border:1px solid rgba(73,137,192,.3);border-radius:50%;z-index:1}.orbit-one{width:440px;height:250px;transform:rotate(-22deg)}.orbit-two{width:520px;height:300px;transform:rotate(18deg)}.visual-caption{position:absolute;z-index:3;left:7%;bottom:8%;display:flex;gap:10px;align-items:center;padding:12px 15px;border-radius:13px;background:#fff;box-shadow:var(--shadow)}.caption-symbol{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:#eaf3fb;color:var(--blue-dark)}.visual-caption strong{font-size:11px}.visual-caption small{font-size:9px;color:var(--muted)}
+.process-section{padding:88px 0 100px;background:#f3f7fb}.process-heading{text-align:center;margin-bottom:42px}.process-heading h2{max-width:650px;margin:10px auto 0}.process-grid{display:grid;grid-template-columns:1fr 35px 1fr 35px 1fr;align-items:center;gap:18px}.process-step{position:relative;min-height:205px;padding:27px 25px;border:1px solid #e1eaf2;border-radius:17px;background:#fff}.step-count{position:absolute;right:20px;top:18px;color:#9bb4ca;font-size:11px;font-weight:800;letter-spacing:1px}.step-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#e8f2fb;color:var(--blue-dark);font-size:22px;margin-bottom:17px}.process-step h3{font-size:17px;letter-spacing:-.4px;margin-bottom:7px}.process-step p{margin:0;color:var(--muted);font-size:12px}.process-arrow{text-align:center;color:var(--blue);font-size:25px}
+.final-cta{position:relative;overflow:hidden;background:linear-gradient(110deg,#0b3159,#0c4a7e);color:#fff;padding:62px 0}.cta-glow{position:absolute;right:-100px;top:-240px;width:570px;height:570px;border:1px solid rgba(255,255,255,.12);border-radius:50%;box-shadow:0 0 0 45px rgba(255,255,255,.025),0 0 0 90px rgba(255,255,255,.02)}.cta-content{position:relative;display:flex;justify-content:space-between;align-items:center;gap:35px}.cta-content .eyebrow{color:#a8d1f2}.cta-content h2{max-width:700px;margin:11px 0 0;font-size:clamp(29px,3.6vw,43px);line-height:1.16;color:#fff}.cta-content .button{flex-shrink:0}.site-footer{background:#071a31;color:#dce8f4}.footer-main{display:grid;grid-template-columns:1.7fr .8fr .8fr 1.2fr;gap:55px;padding-block:57px 48px}.brand-light{color:#fff}.footer-brand p{max-width:270px;margin:16px 0 0;color:#9fb1c4;font-size:12px}.footer-links,.footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:10px;font-size:12px;color:#b7c7d7}.footer-label{margin-bottom:7px;color:#7fa4c7;font-size:9px;font-weight:800;letter-spacing:1.4px}.footer-contact a:first-of-type{color:#fff}.soon{margin-left:5px;color:#7893ad;font-size:9px}.footer-bottom{min-height:60px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;align-items:center;color:#8499ae;font-size:10px}
+@media(max-width:900px){.primary-nav{gap:17px}.primary-nav>a:not(.button){font-size:12px}.hero{min-height:570px}.hero-photo{left:28%}.hero-content{padding-block:75px 95px}.hero-floating-card{right:24px}.section{padding:82px 0}.pricing-layout{gap:35px}.footer-main{gap:28px}.industry-content{padding-inline:45px}}
+@media(max-width:700px){.container{width:min(100% - 36px,540px)}.site-header{height:70px}.brand{font-size:19px}.menu-toggle{width:42px;height:42px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;border:1px solid var(--line);border-radius:12px;background:#fff}.menu-toggle span{width:17px;height:2px;background:var(--navy);border-radius:3px}.primary-nav{position:absolute;top:69px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;padding:12px 22px 22px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 15px 25px rgba(12,40,70,.08)}.primary-nav.is-open{display:flex}.primary-nav>a:not(.button),.language-switch{padding:12px 0;text-align:left;font-size:14px}.nav-cta{margin-top:9px}.hero{min-height:700px;align-items:flex-start}.hero-photo{inset:320px 0 0;background-position:center 35%}.hero-shade{background:linear-gradient(180deg,#f0f7fd 0%,#f0f7fd 42%,rgba(240,247,253,.78) 57%,rgba(240,247,253,0) 78%)}.hero-content{padding-block:60px 320px}.eyebrow{font-size:9px}h1{max-width:540px;font-size:clamp(39px,11vw,55px);margin-top:15px}.hero-content>p{max-width:500px;font-size:15px}.hero-floating-card{right:18px;bottom:17px;padding:10px 13px}.trust-grid{grid-template-columns:1fr 1fr;padding-block:15px;gap:15px}.trust-grid>div{justify-content:flex-start;font-size:11px}.trust-grid>div+div{border:0}.trust-icon{font-size:19px}.section{padding:72px 0}.section-heading{display:block;margin-bottom:27px}.section-heading>p{margin-top:15px}.section-heading h2,.process-heading h2{font-size:34px}.service-grid{grid-template-columns:1fr;gap:16px}.service-card{display:grid;grid-template-columns:38% 1fr}.service-image{height:100%;min-height:220px}.service-copy{padding:20px 17px}.service-copy p{min-height:0;font-size:12px}.service-copy h3{font-size:16px}.service-icon{width:32px;height:32px;margin-bottom:11px}.text-link{font-size:11px}.industry-section{grid-template-columns:1fr}.industry-image{min-height:250px;height:250px}.industry-content{padding:48px 34px 53px}.industry-content h2{font-size:34px}.industry-accent{left:17px;height:100px}.pricing-section{padding-block:72px}.pricing-layout{grid-template-columns:1fr;gap:35px}.pricing-copy h2{font-size:39px}.pricing-visual{height:260px}.pricing-visual:before{width:270px;height:270px}.process-section{padding:72px 0}.process-heading{margin-bottom:30px}.process-grid{grid-template-columns:1fr;gap:12px}.process-step{min-height:0;padding:22px}.process-arrow{transform:rotate(90deg);font-size:20px;line-height:1}.cta-content{display:block}.cta-content h2{font-size:34px;margin-bottom:25px}.footer-main{grid-template-columns:1fr 1fr;gap:35px 24px;padding-block:45px 35px}.footer-brand{grid-column:1/-1}.footer-bottom{padding-block:15px;display:block;line-height:2}.footer-bottom span{display:block}}
+@media(max-width:390px){.hero-actions{align-items:stretch;flex-direction:column;max-width:260px}.service-card{grid-template-columns:1fr}.service-image{height:160px;min-height:0}.footer-main{gap:28px 16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* Consultation planner modal */
+body.modal-open{overflow:hidden}
+.consultation-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.consultation-modal.is-visible{display:flex}
+.consultation-backdrop{position:absolute;inset:0;background:rgba(5,20,38,.58);backdrop-filter:blur(5px)}
+.consultation-dialog{position:relative;z-index:1;width:min(100%,740px);max-height:min(94vh,900px);overflow:auto;padding:48px 42px 34px;background:#fff;border-radius:20px;box-shadow:0 28px 90px rgba(3,20,39,.28)}
+.consultation-close{position:absolute;right:20px;top:18px;width:40px;height:40px;border:1px solid #e3e9ef;border-radius:50%;background:#fff;color:#26394c;font-size:26px;line-height:1;cursor:pointer}
+.consultation-eyebrow{display:flex;align-items:center;gap:11px;margin:0 48px 20px 0;color:#477ba9;font-size:11px;font-weight:800;letter-spacing:1.5px}
+.consultation-eyebrow>span{width:24px;height:4px;background:#ca2128;display:inline-block;flex:none}
+.consultation-dialog h2{margin:0 0 14px;color:#172e47;font-size:clamp(29px,4vw,38px);line-height:1.16;letter-spacing:-1.2px}
+.consultation-intro{max-width:630px;margin:0 0 26px;color:#6c7885;font-size:15px;line-height:1.8}
+.consultation-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px}
+.consultation-fields label,.consultation-notes{display:flex;flex-direction:column;gap:8px;color:#34495d;font-size:13px;font-weight:700}
+.consultation-fields input,.consultation-fields select,.consultation-notes textarea{width:100%;min-height:55px;padding:13px 15px;border:1px solid #d8e0e7;border-radius:9px;background:#fbfcfd;color:#1b3044;font:400 15px var(--font);outline:none}
+.consultation-fields input:focus,.consultation-fields select:focus,.consultation-notes textarea:focus{border-color:#558bc3;box-shadow:0 0 0 3px rgba(85,139,195,.13)}
+.consultation-topics{display:flex;flex-wrap:wrap;gap:10px;margin:25px 0 22px;padding:0;border:0}
+.consultation-topics legend{width:100%;margin-bottom:10px;color:#34495d;font-size:13px;font-weight:700}
+.consultation-topics label{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #dce3e9;border-radius:9px;color:#34495d;font-size:12px;cursor:pointer}
+.consultation-topics input{width:16px;height:16px;margin:0;accent-color:#286da9}
+.consultation-notes textarea{min-height:94px;resize:vertical}
+.consultation-submit{min-height:62px;display:flex;align-items:center;justify-content:center;gap:16px;width:100%;margin-top:24px;padding:14px 20px;border:0;border-radius:9px;background:#3678b2;color:#fff;font:700 15px var(--font);cursor:pointer;transition:background .2s,transform .2s}
+.consultation-submit:hover{background:#286da9;transform:translateY(-1px)}
+.consultation-privacy{margin:14px 0 0;color:#87919b;font-size:10px;line-height:1.6}
+.consultation-success-icon{width:70px;height:70px;display:grid;place-items:center;margin:0 0 28px;border-radius:50%;background:#eaf5f0;color:#43866d;font-size:30px}
+.consultation-preview{max-height:275px;overflow:auto;margin:0;padding:22px;border:1px solid #dce3e9;border-radius:10px;background:#fbfcfd;color:#263b4f;font:400 13px/1.9 var(--font);white-space:pre-wrap;overflow-wrap:anywhere}
+.consultation-actions{display:grid;grid-template-columns:1.3fr .8fr;gap:14px;margin-top:30px}
+.consultation-actions .consultation-submit{margin:0}
+.consultation-edit{min-height:62px;padding:12px 18px;border:1px solid #d7e0e8;border-radius:9px;background:#fff;color:#25394c;font:700 14px var(--font);cursor:pointer}
+.consultation-edit:hover{background:#f5f8fb}
+[hidden]{display:none!important}
+@media(max-width:600px){
+  .consultation-modal{padding:10px}
+  .consultation-dialog{max-height:96vh;padding:40px 22px 25px;border-radius:15px}
+  .consultation-fields{grid-template-columns:1fr;gap:14px}
+  .consultation-topics{gap:8px}
+  .consultation-topics label{flex:1 1 auto}
+  .consultation-actions{grid-template-columns:1fr}
+  .consultation-dialog h2{font-size:29px}
+}
+
+  </style>
+</head>
+<body>
+  <!-- Keep the assets folder beside this index.html file in the GitHub repository. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Your IT Team home">
+        <span class="brand-mark" aria-hidden="true"><i></i><b></b></span>
+        <span>Your IT Team</span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#industries">Industries</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <button class="language-switch" type="button" data-language-toggle aria-label="Switch language">EN <span>⌄</span></button>
+        <a class="button button-primary nav-cta" href="#consultation-modal" data-open-consultation>Book a 15-minute call <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-photo" role="img" aria-label="IT professionals collaborating with a small business team"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PEOPLE-FIRST IT PARTNER</div>
+        <h1>IT support from people who <em>know your business.</em></h1>
+        <p>We help small businesses manage their computers, protect their systems, and get more out of Microsoft 365.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#consultation-modal" data-open-consultation>Book a 15-minute call <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#pricing">See pricing <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-check">✓</span> Practical support. Real relationships. No jargon.</div>
+      </div>
+      <div class="hero-floating-card"><span class="floating-icon">✦</span><span><strong>People-first support</strong><small>Technology that works for you.</small></span></div>
+    </section>
+
+    <section class="trust-strip" aria-label="Our approach">
+      <div class="container trust-grid">
+        <div><span class="trust-icon">⌁</span><span>Reliable ongoing support</span></div>
+        <div><span class="trust-icon">♡</span><span>Personal relationships</span></div>
+        <div><span class="trust-icon">⛨</span><span>Proactive protection</span></div>
+        <div><span class="trust-icon">⚙</span><span>We learn your setup</span></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">WHAT WE TAKE CARE OF</span><h2>Everything IT. <em>One team.</em></h2></div>
+          <p>Friendly experts who keep your people productive, your systems protected and your tools working together.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-image"><img src="https://as1.ftcdn.net/v2/jpg/21/89/82/44/1000_F_2189824434_WtD4oownJCnjizy4aqi8e9D2C9jtMYsl.jpg" alt="Laptop representing day-to-day IT support" loading="lazy"><span class="service-number">01</span></div>
+            <div class="service-copy"><div class="service-icon">⌘</div><h3>Day-to-day IT support</h3><p>Quick, dependable help with computers, users and the everyday tech your team relies on.</p><a class="text-link" href="#contact">Explore IT support <span>→</span></a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-image"><img src="assets/cybersecurity.jpg" alt="Digital security shield representing cybersecurity" loading="lazy"><span class="service-number">02</span></div>
+            <div class="service-copy"><div class="service-icon">⛨</div><h3>Cybersecurity</h3><p>Practical protection that helps reduce risk and keep your business data safer.</p><a class="text-link" href="#contact">Explore cybersecurity <span>→</span></a></div>
+          </article>
+          <article class="service-card">
+            <div class="service-image"><img src="assets/microsoft-365.jpg" alt="Microsoft 365 collaboration tools" loading="lazy"><span class="service-number">03</span></div>
+            <div class="service-copy"><div class="service-icon">▦</div><h3>Microsoft 365</h3><p>Get more from the tools you use every day, from email and Teams to file sharing.</p><a class="text-link" href="#contact">Explore Microsoft 365 <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="industry-section" id="industries">
+      <div class="industry-image"><img src="assets/warehouse-team.jpg" alt="Team member working in a modern warehouse" loading="lazy"></div>
+      <div class="industry-content">
+        <span class="eyebrow">BUILT AROUND YOUR BUSINESS</span>
+        <h2>Practical IT support for <em>manufacturing and distribution.</em></h2>
+        <p>Keep your office, warehouse, and production teams connected and supported. We understand that when technology slows down, work slows down.</p>
+        <a class="text-link" href="#contact">Talk with our team <span>→</span></a>
+        <span class="industry-accent" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="section pricing-section" id="pricing">
+      <div class="container pricing-layout">
+        <div class="pricing-copy">
+          <span class="eyebrow">CLEAR, PREDICTABLE SUPPORT</span>
+          <h2>Straightforward monthly <em>IT support.</em></h2>
+          <p>See what’s included and how we build a plan around your business. No one-size-fits-all checklist—just the support your team needs.</p>
+          <a class="button button-primary" href="#contact">See pricing <span aria-hidden="true">→</span></a>
+          <div class="pricing-points"><span>✓ Tailored to your setup</span><span>✓ Ongoing support</span></div>
+        </div>
+        <div class="pricing-visual">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <img src="assets/security-laptop.jpg" alt="Laptop with a digital security interface" loading="lazy">
+          <div class="visual-caption"><span class="caption-symbol">✳</span><span><strong>Support that fits</strong><small>Your people, your tools, your way.</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="about">
+      <div class="container">
+        <div class="process-heading"><span class="eyebrow">A SIMPLE WAY TO GET STARTED</span><h2>Good support starts with <em>a conversation.</em></h2></div>
+        <div class="process-grid">
+          <article class="process-step"><span class="step-count">01</span><div class="step-icon">▣</div><h3>Book a call</h3><p>Tell us a little about your business and what you need.</p></article>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <article class="process-step"><span class="step-count">02</span><div class="step-icon">☷</div><h3>Understand your setup</h3><p>We learn how your people work and what your technology needs.</p></article>
+          <div class="process-arrow" aria-hidden="true">→</div>
+          <article class="process-step"><span class="step-count">03</span><div class="step-icon">✓</div><h3>Get dependable support</h3><p>Move forward with an IT partner who knows your business.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="contact">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="container cta-content"><div><span class="eyebrow">LET'S MAKE IT WORK BETTER</span><h2>Let’s talk about what your business needs from IT.</h2></div><a class="button button-light" href="#consultation-modal" data-open-consultation>Book a 15-minute call <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><b></b></span><span>Your IT Team</span></a><p>Your trusted IT partner for small business. Friendly people, dependable support and technology that works.</p></div>
+      <div class="footer-links"><span class="footer-label">EXPLORE</span><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div class="footer-links"><span class="footer-label">MORE</span><a href="#privacy">Privacy Policy</a><a href="#top" data-language-toggle>Français</a></div>
+      <div class="footer-contact"><span class="footer-label">LET'S CONNECT</span><a href="mailto:hello@youritteam.example">hello@youritteam.example</a><a href="#consultation-modal" data-open-consultation>Book an introductory call ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Your IT Team. All rights reserved. Developed by Zannatul.</span><span>Thoughtful IT support for growing businesses.</span></div>
+  </footer>
+
+  <!-- Consultation request modal -->
+  <div class="consultation-modal" id="consultation-modal" aria-hidden="true">
+    <div class="consultation-backdrop" data-close-consultation></div>
+    <section class="consultation-dialog" role="dialog" aria-modal="true"
+             aria-labelledby="consultation-title" aria-describedby="consultation-description">
+      <button class="consultation-close" type="button" aria-label="Close dialog" data-close-consultation>×</button>
+
+      <div id="consultation-form-view">
+        <div class="consultation-eyebrow"><span></span>A USEFUL FIRST CONVERSATION</div>
+        <h2 id="consultation-title">Tell us a little about your team.</h2>
+        <p class="consultation-intro" id="consultation-description">
+          Put together a short brief for a useful 15-minute conversation about your business and its IT.
+        </p>
+
+        <form id="consultation-form">
+          <div class="consultation-fields">
+            <label>Your name *
+              <input name="name" type="text" autocomplete="name" required>
+            </label>
+            <label>Work email *
+              <input name="email" type="email" autocomplete="email" required>
+            </label>
+            <label>Company *
+              <input name="company" type="text" autocomplete="organization" required>
+            </label>
+            <label>Team size *
+              <select name="teamSize" required>
+                <option value="">Select your team size</option>
+                <option>1–9</option><option>10–24</option><option>25–49</option>
+                <option>50–99</option><option>100–249</option><option>250+</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="consultation-topics">
+            <legend>What would you like to talk about?</legend>
+            <label><input type="checkbox" name="topics" value="Day-to-day IT Support"> IT support</label>
+            <label><input type="checkbox" name="topics" value="Cybersecurity"> Cybersecurity</label>
+            <label><input type="checkbox" name="topics" value="Microsoft 365 Support"> Microsoft 365</label>
+          </fieldset>
+
+          <label class="consultation-notes">Anything else on your mind? (Optional)
+            <textarea name="notes" rows="3"></textarea>
+          </label>
+          <button class="consultation-submit" type="submit">Prepare my call request <span aria-hidden="true">→</span></button>
+          <p class="consultation-privacy">Your details stay in this browser. This planner creates a brief to download and share; it does not send a request or book an appointment.</p>
+        </form>
+      </div>
+
+      <div id="consultation-success-view" hidden>
+        <div class="consultation-success-icon" aria-hidden="true">✓</div>
+        <div class="consultation-eyebrow"><span></span>A LITTLE PREPARATION. A BETTER CONVERSATION.</div>
+        <h2>Your conversation brief is ready.</h2>
+        <p class="consultation-intro">Download it to share with your Your IT Team contact. No request has been sent, and a time still needs to be confirmed.</p>
+        <pre class="consultation-preview" id="consultation-preview" tabindex="0"></pre>
+        <div class="consultation-actions">
+          <button class="consultation-submit consultation-download" id="download-brief" type="button">Download my brief <span aria-hidden="true">↓</span></button>
+          <button class="consultation-edit" id="edit-brief" type="button">Edit details</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    (() => {
+      const menuButton = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('#primary-nav');
+
+      // Responsive navigation menu
+      if (menuButton && nav) {
+        menuButton.addEventListener('click', () => {
+          const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+          menuButton.setAttribute('aria-expanded', String(!isOpen));
+          menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+          nav.classList.toggle('is-open', !isOpen);
+        });
+
+        nav.querySelectorAll('a[href^="#"]:not([data-open-consultation])').forEach(link => {
+          link.addEventListener('click', () => {
+            nav.classList.remove('is-open');
+            menuButton.setAttribute('aria-expanded', 'false');
+            menuButton.setAttribute('aria-label', 'Open navigation');
+          });
+        });
+      }
+
+      // Consultation brief modal
+      const modal = document.getElementById('consultation-modal');
+      const formView = document.getElementById('consultation-form-view');
+      const successView = document.getElementById('consultation-success-view');
+      const form = document.getElementById('consultation-form');
+      const preview = document.getElementById('consultation-preview');
+      let latestBrief = '';
+
+      function openModal() {
+        modal.classList.add('is-visible');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('modal-open');
+        formView.hidden = false;
+        successView.hidden = true;
+        window.setTimeout(() => form.querySelector('input[name="name"]').focus(), 50);
+      }
+
+      function closeModal() {
+        modal.classList.remove('is-visible');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('modal-open');
+      }
+
+      document.querySelectorAll('[data-open-consultation]').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          if (nav) nav.classList.remove('is-open');
+          if (menuButton) menuButton.setAttribute('aria-expanded', 'false');
+          openModal();
+        });
+      });
+
+      modal.querySelectorAll('[data-close-consultation]').forEach(button => {
+        button.addEventListener('click', closeModal);
+      });
+
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && modal.classList.contains('is-visible')) closeModal();
+      });
+
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+
+        const data = new FormData(form);
+        const topics = data.getAll('topics');
+        latestBrief = [
+          'YOUR IT TEAM — CONSULTATION BRIEF',
+          'Requested conversation: 15 minutes',
+          '',
+          'Name: ' + data.get('name'),
+          'Email: ' + data.get('email'),
+          'Company: ' + data.get('company'),
+          'Team size: ' + data.get('teamSize'),
+          'Topics: ' + (topics.length ? topics.join(', ') : 'Not specified'),
+          '',
+          'Additional notes:',
+          data.get('notes') || 'None provided',
+          '',
+          'Prepared locally. Not submitted. Appointment to be confirmed.'
+        ].join('\n');
+
+        preview.textContent = latestBrief;
+        formView.hidden = true;
+        successView.hidden = false;
+        document.querySelector('.consultation-dialog').scrollTop = 0;
+        document.getElementById('download-brief').focus();
+      });
+
+      document.getElementById('download-brief').addEventListener('click', () => {
+        const file = new Blob([latestBrief], { type: 'text/plain;charset=utf-8' });
+        const url = URL.createObjectURL(file);
+        const downloadLink = document.createElement('a');
+        downloadLink.href = url;
+        downloadLink.download = 'your-it-team-consultation-brief.txt';
+        document.body.appendChild(downloadLink);
+        downloadLink.click();
+        downloadLink.remove();
+        URL.revokeObjectURL(url);
+      });
+
+      document.getElementById('edit-brief').addEventListener('click', () => {
+        successView.hidden = true;
+        formView.hidden = false;
+        form.querySelector('input[name="name"]').focus();
+      });
+
+      // Footer year
+      const year = document.getElementById('year');
+      if (year) year.textContent = new Date().getFullYear();
+    })();
+  </script>
+
+  <script>
+    (() => {
+      const copy = {
+        en: {
+          nav: ["Services", "Industries", "Pricing", "About", "Contact"],
+          navCta: "Book a 15-minute call",
+          skip: "Skip to content",
+          heroEyebrow: "YOUR PEOPLE-FIRST IT PARTNER",
+          heroTitle: "IT support from people who <em>know your business.</em>",
+          heroText: "We help small businesses manage their computers, protect their systems, and get more out of Microsoft 365.",
+          book: "Book a 15-minute call",
+          pricing: "See pricing",
+          heroNote: "Practical support. Real relationships. No jargon.",
+          floatingTitle: "People-first support",
+          floatingText: "Technology that works for you.",
+          trust: ["Reliable ongoing support", "Personal relationships", "Proactive protection", "We learn your setup"],
+          servicesEyebrow: "WHAT WE TAKE CARE OF",
+          servicesTitle: "Everything IT. <em>One team.</em>",
+          servicesIntro: "Friendly experts who keep your people productive, your systems protected and your tools working together.",
+          serviceTitles: ["Day-to-day IT support", "Cybersecurity", "Microsoft 365"],
+          serviceTexts: [
+            "Quick, dependable help with computers, users and the everyday tech your team relies on.",
+            "Practical protection that helps reduce risk and keep your business data safer.",
+            "Get more from the tools you use every day, from email and Teams to file sharing."
+          ],
+          serviceLinks: ["Explore IT support", "Explore cybersecurity", "Explore Microsoft 365"],
+          industryEyebrow: "BUILT AROUND YOUR BUSINESS",
+          industryTitle: "Practical IT support for <em>manufacturing and distribution.</em>",
+          industryText: "Keep your office, warehouse, and production teams connected and supported. We understand that when technology slows down, work slows down.",
+          talk: "Talk with our team",
+          pricingEyebrow: "CLEAR, PREDICTABLE SUPPORT",
+          pricingTitle: "Straightforward monthly <em>IT support.</em>",
+          pricingText: "See what’s included and how we build a plan around your business. No one-size-fits-all checklist—just the support your team needs.",
+          pricingPoints: ["✓ Tailored to your setup", "✓ Ongoing support"],
+          visualTitle: "Support that fits",
+          visualText: "Your people, your tools, your way.",
+          processEyebrow: "A SIMPLE WAY TO GET STARTED",
+          processTitle: "Good support starts with <em>a conversation.</em>",
+          steps: [
+            ["Book a call", "Tell us a little about your business and what you need."],
+            ["Understand your setup", "We learn how your people work and what your technology needs."],
+            ["Get dependable support", "Move forward with an IT partner who knows your business."]
+          ],
+          ctaEyebrow: "LET'S MAKE IT WORK BETTER",
+          ctaTitle: "Let’s talk about what your business needs from IT.",
+          footerAbout: "Your trusted IT partner for small business. Friendly people, dependable support and technology that works.",
+          footerExplore: "EXPLORE",
+          footerMore: "MORE",
+          footerContact: "LET'S CONNECT",
+          privacy: "Privacy Policy",
+          footerBook: "Book an introductory call",
+          footerTagline: "Thoughtful IT support for growing businesses.",
+          skipYear: "All rights reserved. Developed by Zannatul.",
+          modalEyebrow: "A USEFUL FIRST CONVERSATION",
+          modalTitle: "Tell us a little about your team.",
+          modalIntro: "Put together a short brief for a useful 15-minute conversation about your business and its IT.",
+          name: "Your name *",
+          email: "Work email *",
+          company: "Company *",
+          teamSize: "Team size *",
+          selectTeam: "Select your team size",
+          topicsLegend: "What would you like to talk about?",
+          topicIT: "IT support",
+          topicCyber: "Cybersecurity",
+          topicM365: "Microsoft 365",
+          notes: "Anything else on your mind? (Optional)",
+          submit: "Prepare my call request",
+          privacyNote: "Your details stay in this browser. This planner creates a brief to download and share; it does not send a request or book an appointment.",
+          successEyebrow: "A LITTLE PREPARATION. A BETTER CONVERSATION.",
+          successTitle: "Your conversation brief is ready.",
+          successIntro: "Download it to share with your Your IT Team contact. No request has been sent, and a time still needs to be confirmed.",
+          download: "Download my brief",
+          edit: "Edit details",
+          languageLabel: "Switch language"
+        },
+        fr: {
+          nav: ["Services", "Secteurs", "Tarifs", "À propos", "Contact"],
+          navCta: "Réserver un appel de 15 minutes",
+          skip: "Aller au contenu",
+          heroEyebrow: "VOTRE PARTENAIRE INFORMATIQUE, À VOS CÔTÉS",
+          heroTitle: "Un support informatique assuré par des personnes qui <em>connaissent votre entreprise.</em>",
+          heroText: "Nous aidons les petites entreprises à gérer leurs ordinateurs, à protéger leurs systèmes et à tirer le meilleur parti de Microsoft 365.",
+          book: "Réserver un appel de 15 minutes",
+          pricing: "Voir les tarifs",
+          heroNote: "Un accompagnement concret. De vraies relations. Sans jargon.",
+          floatingTitle: "Un support centré sur les personnes",
+          floatingText: "Une technologie qui travaille pour vous.",
+          trust: ["Un accompagnement continu", "Des relations humaines", "Une protection proactive", "Nous apprenons à vous connaître"],
+          servicesEyebrow: "NOS DOMAINES D’INTERVENTION",
+          servicesTitle: "Toute l’informatique. <em>Une seule équipe.</em>",
+          servicesIntro: "Des experts accessibles qui favorisent la productivité de vos équipes, protègent vos systèmes et font fonctionner vos outils ensemble.",
+          serviceTitles: ["Support informatique quotidien", "Cybersécurité", "Microsoft 365"],
+          serviceTexts: [
+            "Une aide rapide et fiable pour les ordinateurs, les utilisateurs et les outils technologiques du quotidien.",
+            "Une protection concrète pour réduire les risques et mieux protéger les données de votre entreprise.",
+            "Tirez le meilleur parti de vos outils quotidiens, de la messagerie et Teams au partage de fichiers."
+          ],
+          serviceLinks: ["Découvrir le support informatique", "Découvrir la cybersécurité", "Découvrir Microsoft 365"],
+          industryEyebrow: "UNE APPROCHE ADAPTÉE À VOTRE ENTREPRISE",
+          industryTitle: "Un support informatique concret pour <em>l’industrie et la distribution.</em>",
+          industryText: "Gardez vos bureaux, entrepôts et équipes de production connectés et accompagnés. Lorsque la technologie ralentit, c’est toute l’activité qui ralentit.",
+          talk: "Parler avec notre équipe",
+          pricingEyebrow: "UN SUPPORT CLAIR ET PRÉVISIBLE",
+          pricingTitle: "Un support informatique <em>mensuel et transparent.</em>",
+          pricingText: "Découvrez les services inclus et comment nous élaborons un plan adapté à votre entreprise. Pas de formule standardisée : uniquement le support dont votre équipe a besoin.",
+          pricingPoints: ["✓ Adapté à votre environnement", "✓ Support continu"],
+          visualTitle: "Un support adapté",
+          visualText: "Vos équipes, vos outils, votre façon de travailler.",
+          processEyebrow: "UN DÉMARRAGE EN TOUTE SIMPLICITÉ",
+          processTitle: "Un bon accompagnement commence par <em>une conversation.</em>",
+          steps: [
+            ["Planifier un appel", "Présentez-nous votre entreprise et vos besoins."],
+            ["Comprendre votre environnement", "Nous découvrons le fonctionnement de vos équipes et les besoins de votre technologie."],
+            ["Bénéficier d’un support fiable", "Avancez avec un partenaire informatique qui connaît votre entreprise."]
+          ],
+          ctaEyebrow: "AMÉLIORONS VOTRE QUOTIDIEN",
+          ctaTitle: "Parlons des besoins informatiques de votre entreprise.",
+          footerAbout: "Votre partenaire informatique de confiance pour les petites entreprises. Une équipe accessible, un support fiable et une technologie utile.",
+          footerExplore: "EXPLORER",
+          footerMore: "INFORMATIONS",
+          footerContact: "CONTACTEZ-NOUS",
+          privacy: "Politique de confidentialité",
+          footerBook: "Planifier un premier appel",
+          footerTagline: "Un support informatique attentif pour accompagner votre croissance.",
+          skipYear: "Tous droits réservés. Développé par Zannatul.",
+          modalEyebrow: "UN PREMIER ÉCHANGE UTILE",
+          modalTitle: "Parlez-nous un peu de votre équipe.",
+          modalIntro: "Préparez un bref résumé pour un échange utile de 15 minutes sur votre entreprise et son informatique.",
+          name: "Votre nom *",
+          email: "E-mail professionnel *",
+          company: "Entreprise *",
+          teamSize: "Taille de l’équipe *",
+          selectTeam: "Sélectionnez la taille de votre équipe",
+          topicsLegend: "Quels sujets souhaitez-vous aborder ?",
+          topicIT: "Support informatique",
+          topicCyber: "Cybersécurité",
+          topicM365: "Microsoft 365",
+          notes: "Un autre sujet à partager ? (Facultatif)",
+          submit: "Préparer ma demande d’appel",
+          privacyNote: "Vos informations restent dans ce navigateur. Cet outil crée un résumé à télécharger et à partager ; il n’envoie aucune demande et ne réserve aucun rendez-vous.",
+          successEyebrow: "UN PEU DE PRÉPARATION POUR UN MEILLEUR ÉCHANGE.",
+          successTitle: "Votre résumé de conversation est prêt.",
+          successIntro: "Téléchargez-le pour le partager avec votre contact chez Your IT Team. Aucune demande n’a été envoyée et l’horaire reste à confirmer.",
+          download: "Télécharger mon résumé",
+          edit: "Modifier les informations",
+          languageLabel: "Changer de langue"
+        }
+      };
+
+      let language = "en";
+      const $ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+      const setHTML = (selector, value, root = document) => {
+        const el = root.querySelector(selector);
+        if (el) el.innerHTML = value;
+      };
+      const setText = (selector, value, root = document) => {
+        const el = root.querySelector(selector);
+        if (el) el.textContent = value;
+      };
+      const setBeforeChild = (el, value) => {
+        if (!el) return;
+        const textNode = Array.from(el.childNodes).find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
+        if (textNode) textNode.textContent = value + " ";
+      };
+
+      function applyLanguage(next) {
+        language = next === "fr" ? "fr" : "en";
+        const t = copy[language];
+        document.documentElement.lang = language;
+
+        const navLinks = $("#primary-nav > a:not(.button)");
+        navLinks.forEach((el, i) => { if (t.nav[i]) el.textContent = t.nav[i]; });
+        $("[data-language-toggle]").forEach(el => {
+          if (el.classList.contains("language-switch")) {
+            el.innerHTML = (language === "en" ? "EN" : "FR") + " <span>⌄</span>";
+            el.setAttribute("aria-label", t.languageLabel);
+          } else {
+            el.textContent = language === "en" ? "Français" : "English";
+          }
+        });
+
+        const navCta = document.querySelector(".nav-cta");
+        if (navCta) navCta.innerHTML = t.navCta + ' <span aria-hidden="true">↗</span>';
+        setText(".skip-link", t.skip);
+        setHTML(".hero-content .eyebrow", '<span class="eyebrow-dot"></span> ' + t.heroEyebrow);
+        setHTML(".hero-content h1", t.heroTitle);
+        setText(".hero-content > p", t.heroText);
+        const heroButtons = $(".hero-actions a");
+        if (heroButtons[0]) heroButtons[0].innerHTML = t.book + ' <span aria-hidden="true">↗</span>';
+        if (heroButtons[1]) heroButtons[1].innerHTML = t.pricing + ' <span aria-hidden="true">→</span>';
+        setHTML(".hero-note", '<span class="note-check">✓</span> ' + t.heroNote);
+        setText(".hero-floating-card strong", t.floatingTitle);
+        setText(".hero-floating-card small", t.floatingText);
+
+        $(".trust-grid > div > span:last-child").forEach((el, i) => { if (t.trust[i]) el.textContent = t.trust[i]; });
+        setText(".services-section .section-heading .eyebrow", t.servicesEyebrow);
+        setHTML(".services-section .section-heading h2", t.servicesTitle);
+        setText(".services-section .section-heading > p", t.servicesIntro);
+        $(".service-card h3").forEach((el, i) => { if (t.serviceTitles[i]) el.textContent = t.serviceTitles[i]; });
+        $(".service-card .service-copy p").forEach((el, i) => { if (t.serviceTexts[i]) el.textContent = t.serviceTexts[i]; });
+        $(".service-card .text-link").forEach((el, i) => { if (t.serviceLinks[i]) el.innerHTML = t.serviceLinks[i] + " <span>→</span>"; });
+
+        setText(".industry-content .eyebrow", t.industryEyebrow);
+        setHTML(".industry-content h2", t.industryTitle);
+        setText(".industry-content p", t.industryText);
+        const industryLink = document.querySelector(".industry-content .text-link");
+        if (industryLink) industryLink.innerHTML = t.talk + " <span>→</span>";
+
+        setText(".pricing-copy .eyebrow", t.pricingEyebrow);
+        setHTML(".pricing-copy h2", t.pricingTitle);
+        setText(".pricing-copy > p", t.pricingText);
+        const pricingButton = document.querySelector(".pricing-copy > .button");
+        if (pricingButton) pricingButton.innerHTML = t.pricing + ' <span aria-hidden="true">→</span>';
+        $(".pricing-points span").forEach((el, i) => { if (t.pricingPoints[i]) el.textContent = t.pricingPoints[i]; });
+        setText(".visual-caption strong", t.visualTitle);
+        setText(".visual-caption small", t.visualText);
+
+        setText(".process-heading .eyebrow", t.processEyebrow);
+        setHTML(".process-heading h2", t.processTitle);
+        $(".process-step").forEach((el, i) => {
+          if (t.steps[i]) {
+            setText("h3", t.steps[i][0], el);
+            setText("p", t.steps[i][1], el);
+          }
+        });
+
+        setText(".cta-content .eyebrow", t.ctaEyebrow);
+        setText(".cta-content h2", t.ctaTitle);
+        const ctaButton = document.querySelector(".cta-content .button");
+        if (ctaButton) ctaButton.innerHTML = t.book + ' <span aria-hidden="true">↗</span>';
+
+        setText(".footer-brand > p", t.footerAbout);
+        const footerGroups = $(".footer-links");
+        if (footerGroups[0]) {
+          setText(".footer-label", t.footerExplore, footerGroups[0]);
+          const links = $("a", footerGroups[0]);
+          links.forEach((el, i) => { if (t.nav[i]) el.textContent = t.nav[i]; });
+        }
+        if (footerGroups[1]) {
+          setText(".footer-label", t.footerMore, footerGroups[1]);
+          const links = $("a", footerGroups[1]);
+          if (links[0]) links[0].textContent = t.privacy;
+        }
+        setText(".footer-contact .footer-label", t.footerContact);
+        const footerCall = document.querySelector(".footer-contact a[data-open-consultation]");
+        if (footerCall) footerCall.textContent = t.footerBook + " ↗";
+        const footerBottom = $(".footer-bottom span");
+        if (footerBottom[0]) footerBottom[0].innerHTML = "© <span id=\"year\">" + new Date().getFullYear() + "</span> Your IT Team. " + t.skipYear;
+        if (footerBottom[1]) footerBottom[1].textContent = t.footerTagline;
+
+        // Consultation form labels and confirmation screen.
+        setText(".consultation-eyebrow", t.modalEyebrow);
+        setText("#consultation-title", t.modalTitle);
+        setText("#consultation-description", t.modalIntro);
+        const fieldLabels = $(".consultation-fields > label");
+        [t.name, t.email, t.company, t.teamSize].forEach((value, i) => setBeforeChild(fieldLabels[i], value));
+        const teamSelect = document.querySelector('select[name="teamSize"]');
+        if (teamSelect && teamSelect.options[0]) teamSelect.options[0].textContent = t.selectTeam;
+        setText(".consultation-topics legend", t.topicsLegend);
+        const topicLabels = $(".consultation-topics label");
+        [t.topicIT, t.topicCyber, t.topicM365].forEach((value, i) => {
+          if (topicLabels[i]) {
+            const textNode = Array.from(topicLabels[i].childNodes).find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
+            if (textNode) textNode.textContent = " " + value;
+          }
+        });
+        const notesLabel = document.querySelector(".consultation-notes");
+        setBeforeChild(notesLabel, t.notes);
+        const submit = document.querySelector(".consultation-submit[type='submit']");
+        if (submit) submit.innerHTML = t.submit + ' <span aria-hidden="true">→</span>';
+        setText(".consultation-privacy", t.privacyNote);
+        const successEyebrow = $("#consultation-success-view .consultation-eyebrow")[0];
+        if (successEyebrow) successEyebrow.textContent = t.successEyebrow;
+        setText("#consultation-success-view h2", t.successTitle);
+        setText("#consultation-success-view .consultation-intro", t.successIntro);
+        const download = document.getElementById("download-brief");
+        if (download) download.innerHTML = t.download + ' <span aria-hidden="true">↓</span>';
+        setText("#edit-brief", t.edit);
+
+        // Update accessible descriptions.
+        const close = document.querySelector(".consultation-close");
+        if (close) close.setAttribute("aria-label", language === "fr" ? "Fermer la fenêtre" : "Close dialog");
+        document.title = language === "fr"
+          ? "Your IT Team | Support informatique adapté à votre entreprise"
+          : "Your IT Team | IT support from people who know your business";
+      }
+
+      function toggleLanguage(event) {
+        if (event) event.preventDefault();
+        applyLanguage(language === "en" ? "fr" : "en");
+      }
+
+      document.querySelectorAll("[data-language-toggle]").forEach(el => {
+        el.addEventListener("click", toggleLanguage);
+      });
+
+      // Let the consultation brief use the currently selected language.
+      const form = document.getElementById("consultation-form");
+      if (form) {
+        form.addEventListener("submit", () => {
+          const data = new FormData(form);
+          const topics = data.getAll("topics");
+          const isFrench = language === "fr";
+          const lines = isFrench ? [
+            "YOUR IT TEAM — RÉSUMÉ DE CONSULTATION",
+            "Échange souhaité : 15 minutes",
+            "",
+            "Nom : " + data.get("name"),
+            "E-mail : " + data.get("email"),
+            "Entreprise : " + data.get("company"),
+            "Taille de l’équipe : " + data.get("teamSize"),
+            "Sujets : " + (topics.length ? topics.join(", ") : "Non précisés"),
+            "",
+            "Informations complémentaires :",
+            data.get("notes") || "Aucune information fournie",
+            "",
+            "Préparé localement. Non envoyé. Le rendez-vous reste à confirmer."
+          ] : [
+            "YOUR IT TEAM — CONSULTATION BRIEF",
+            "Requested conversation: 15 minutes",
+            "",
+            "Name: " + data.get("name"),
+            "Email: " + data.get("email"),
+            "Company: " + data.get("company"),
+            "Team size: " + data.get("teamSize"),
+            "Topics: " + (topics.length ? topics.join(", ") : "Not specified"),
+            "",
+            "Additional notes:",
+            data.get("notes") || "None provided",
+            "",
+            "Prepared locally. Not submitted. Appointment to be confirmed."
+          ];
+          const preview = document.getElementById("consultation-preview");
+          // The original form handler also prepares a brief; refresh the visible
+          // preview after it finishes so the selected language is retained.
+          if (preview) window.setTimeout(() => { preview.textContent = lines.join("\n"); }, 0);
+        }, true);
+      }
+
+      // Download the visible brief so the downloaded file matches the selected language.
+      const downloadButton = document.getElementById("download-brief");
+      if (downloadButton) {
+        downloadButton.addEventListener("click", event => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          const preview = document.getElementById("consultation-preview");
+          const content = preview ? preview.textContent : "";
+          const file = new Blob([content], { type: "text/plain;charset=utf-8" });
+          const url = URL.createObjectURL(file);
+          const link = document.createElement("a");
+          link.href = url;
+          link.download = language === "fr"
+            ? "your-it-team-resume-consultation.txt"
+            : "your-it-team-consultation-brief.txt";
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          URL.revokeObjectURL(url);
+        }, true);
+      }
+
+      applyLanguage("en");
+    })();
+  </script>
+
+</body>
+</html>
+
